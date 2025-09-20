@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OdontoClick</title>
+  <link rel="stylesheet" href="estilos.css">
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+  <h1>OdontoClick</h1>
+  <h2>Odontograma Interactivo</h2>
+  <div class="odontograma">
+    <div class="datos">
+      <h2>Datos del paciente</h2>
+      <div class="content-datos">
+        <form id="data-paciente">
+          <label for="fecha">Fecha: </label>
+          <input type="date" id="fecha">
+          <label for="">Nombre Doctor:</label>
+          <input type="text" id="nDoctor">
+          <label for="">Clinica o consultoro:</label>
+          <input type="text" id="consultorio">
+          <label for="">Nombre del paciente:</label>
+          <input type="text" id="nPaciente">
+          <label for="">Apellido del paciente:</label>
+          <input type="text" id="aPaciente">
+          <label for="">Edad del paciente:</label>
+          <input type="text" id="ePaciente">
+          <label for="">DNI:</label>
+          <input type="text" id="dni">
+          <label for="">Telefono:</label>
+          <input type="text" id="telefono">
+          <button>Guardar Datos</button>
+        </form>
+      </form>
+      </div>
+      
+    </div>
+
+    <div class="acciones">
+      <h2>Acciones</h2>
+      <button onclick="descargar_excel()">Descargar Excel</button>
+      <button onclick="resetear()">Reset</button>
+      <textarea id="json-text" rows="6" placeholder="Pega JSON aquí"></textarea>
+      <button onclick="window.print()">Imprimir odontograma</button>
+    </div>
+
+    <div class="json-view" id="json-view" style="display:none;">
+      <h2>JSON exportado</h2>
+      <pre id="json-output"></pre>
+    </div>
+  </div>
+  <div class="contenedor">
+    <a href="index.html">Volver</a>
+  </div>
+ <footer>
+  &copy; OdontoClick 2025 - Todos los derechos reservados - Creador <a href="https://lucasluna235.github.io/LEL-Desarrollos-Web/">LEL Desarrollos Web</a>  
+</footer>
+<script src="save_datas.js"></script>
+</body>
+</html>

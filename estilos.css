@@ -1,0 +1,366 @@
+   *{
+    margin: 0;
+    padding: 0;
+   }
+   body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+    }
+
+    h1{
+      background: #333;
+      width: 98%;
+      margin: 0;
+      padding: 20px;
+      color: #ffff;
+    }
+
+    h1,h2,h3,h4,h5,h6 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    
+    .odontograma {
+      width: 85%;
+      max-width: 850px;
+      display: grid;
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .arcada {
+      width: 85%;
+      max-width: 850px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .arcada h2 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #444;
+    }
+    .dientes {
+      width: 85%;
+      max-width: 850px;
+      display: grid;
+      grid-template-columns: repeat(16, 1fr);
+      gap: 5px;
+    }
+    .diente {
+      padding: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      text-align: center;
+      cursor: pointer;
+      font-size: 13px;
+      background: #fff;
+      transition: transform .2s;
+    }
+    .diente:hover {
+      transform: scale(1.1);
+    }
+    .detalle, .acciones, .json-view {
+      width: 85%;
+      max-width: 850px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .detalle textarea, .acciones textarea {
+      width: 100%;
+      margin-top: 5px;
+      padding: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    
+    button {
+      padding: 10px 10px;
+      margin: 3px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover{
+      background: #000;
+      color: #fff;
+      transition:all .5s ease;
+    }
+
+    .sano { background: white; border: 1px solid #ccc; }
+    .caries { background: #fca5a5; border: 1px solid #dc2626; }
+    .obturacion { background: #fde68a; border: 1px solid #d97706; }
+    .extraido { background: #374151; color: white; }
+    .corona { background: #c7d2fe; border: 1px solid #4338ca; }
+    .implante { background: #bbf7d0; border: 1px solid #15803d; }
+    .json-view pre {
+      white-space: pre-wrap;
+      background: #111;
+      color: #867f7f;
+      padding: 10px;
+      border-radius: 5px;
+      max-height: 300px;
+      overflow-y: auto;
+    }
+
+    /* Mis estilos */
+    .datos{
+      margin: 0 auto;
+      
+      width: 85%;
+      max-width: 850px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .content-datos{
+      width: 200px;
+      height: auto;
+      margin: 0 auto;
+    }
+    .datos label{
+      margin-left: 5px;
+    }
+
+    .datos input{
+      margin-bottom: 10px;
+    }
+
+    .datos strong{
+      margin-bottom: 20px;
+    }
+
+    .contenedor{
+      margin: 0 auto;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .contenedor a{
+      text-decoration: none;
+      width: 300px;
+      background: #000;
+      color: #fff;
+      padding: 10px;
+      border-radius: 5px;
+    }
+
+    .contenedor a:hover{
+      background: #fff;
+      color: #000;
+      transition: all .5s ease;
+    }
+
+    footer{
+      background: #222;
+      width: 95%;
+      margin: 0;
+      padding: 20px;
+      color: #ffff;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    footer a{
+      text-decoration: none;
+      color: #ffff;
+    }
+
+    /* ESTILOS RESPONSIVE */
+    
+    @media screen and (min-width:360px) {
+      .datos{
+        width: 230px;
+      }
+      .arcada{
+        width: 250px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .dientes{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        margin: 0 auto;
+      }
+
+      .detalle textarea{
+        width: 230px;
+      }
+
+      .acciones textarea{
+        width: 230px;
+      }
+    }
+
+    @media screen and (min-width:375px) {
+      .arcada{
+        width: 250px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .dientes{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin: 0 auto;
+      }
+
+      .detalle textarea{
+        width: 230px;
+      }
+
+      .acciones textarea{
+        width: 230px;
+      }
+    }
+
+    @media screen and (min-width:768px) {
+      .datos{
+        width: 530px;
+      }
+      .arcada{
+        width: 530px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .dientes{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin: 0 auto;
+      }
+
+      .detalle{
+        margin: 0 auto;
+      }
+      .detalle textarea{
+        width: 500px;
+      }
+      .acciones{
+        margin: 0 auto;
+      }
+      .acciones textarea{
+        width: 500px;
+      }
+    }
+
+    @media screen and (min-width:820px) {
+      .arcada{
+        width: 530px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .dientes{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin: 0 auto;
+      }
+
+      .detalle{
+        margin: 0 auto;
+      }
+      .detalle textarea{
+        width: 530px;
+      }
+      .acciones{
+        margin: 0 auto;
+      }
+      .acciones textarea{
+        width: 530px;
+      }
+    }
+
+    @media screen and (min-width:912px) {
+      .arcada{
+        width: 612px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .dientes{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin: 0 auto;
+      }
+
+      .detalle{
+        margin: 0 auto;
+      }
+      .detalle textarea{
+        width: 600px;
+      }
+      .acciones{
+        margin: 0 auto;
+      }
+      .acciones textarea{
+        width: 600px;
+      }
+    }
+
+    @media screen and (min-width:1024px) {
+      .datos{
+        width: 800px;
+        margin: 0 auto;
+      }
+      .arcada{
+        width: 700px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .dientes{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin: 0 auto;
+      }
+
+      .detalle{
+        margin: 0 auto;
+      }
+      .detalle textarea{
+        width: 700px;
+      }
+      .acciones{
+        margin: 0 auto;
+      }
+      
+      .acciones textarea{
+        width: 700px;
+      }
+      
+      footer{
+        padding: 3em;
+      }
+
+    }
+
+    @media screen and (min-width:1280px) {
+      .arcada{
+        width: 830px;
+        margin: 0 auto;
+        text-align: center;
+      }
+      .dientes{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        margin: 0 auto;
+      }
+
+      .detalle{
+        margin: 0 auto;
+      }
+      .detalle textarea{
+        width: 830px;
+      }
+      .acciones{
+        margin: 0 auto;
+      }
+      .acciones textarea{
+        width: 830px;
+      }
+    }
+
+
+    

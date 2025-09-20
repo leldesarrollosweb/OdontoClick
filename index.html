@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OdontoClick</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <h1>OdontoClick</h1>
+  <h2>Odontograma Interactivo</h2>
+  <div class="odontograma">
+    <div class="datos">
+      <h2>Datos Generales</h2>
+      <div class="content-datos" id="content-datos"></div>
+    </div>
+    <div class="arcada">
+      <h2>Maxilar superior</h2>
+      <div class="dientes" id="superior"></div>
+    </div>
+    <div class="arcada">
+      <h2>Mandíbula inferior</h2>
+      <div class="dientes" id="inferior"></div>
+    </div>
+
+    <div class="detalle">
+      <h2>Detalle del diente</h2>
+      <div id="detalle-contenido">Haz click en un diente para editar su estado y notas.</div>
+    </div>
+
+    <div class="acciones">
+      <h2>Acciones</h2>
+      <button onclick="descargar_excel()">Descargar Excel</button>
+      <button onclick="resetear()">Reset</button>
+      <button onclick="window.print()">Imprimir odontograma</button>
+    </div>
+
+    
+  </div>
+  <div class="contenedor">
+    <a href="datos_generales.html">Ingresar Datos</a>
+  </div>
+ <footer>
+  &copy; OdontoClick 2025 - Todos los derechos reservados - Creador <a href="https://lucasluna235.github.io/LEL-Desarrollos-Web/">LEL Desarrollos Web</a>  
+</footer>
+<script src="odontograma.js"></script>
+<script src="show_datas.js"></script>
+</body>
+</html>
